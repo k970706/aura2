@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aura seoul | modern dining</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;1,400&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header on-hero">
+        <a href="index.html" class="logo-link">
+            <div class="logo-group">
+                <div class="logo-symbol">
+                    <img src="assets/symbol.png" alt="Aura Symbol">
+                </div>
+                <div class="logo">aura seoul</div>
+            </div>
+        </a>
+        <div class="nav-container">
+            <nav class="nav">
+                <a href="#about" data-ko="소개" data-en="About">소개</a>
+                <a href="#team" data-ko="팀" data-en="Team">팀</a>
+                <a href="#space" data-ko="공간" data-en="Space">공간</a>
+                <a href="#menu-gallery" data-ko="갤러리" data-en="Gallery">갤러리</a>
+                <a href="#menu" data-ko="메뉴" data-en="Menu">메뉴</a>
+                <a href="#booking-experience" data-ko="예약" data-en="Booking">예약</a>
+                <a href="#board" data-ko="커뮤니티" data-en="Community">커뮤니티</a>
+            </nav>
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="ko">KR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Fullscreen Hero Slider -->
+    <section id="hero" class="hero-slider-section">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('assets/gallery-1.png');"></div>
+            <div class="slide" style="background-image: url('assets/gallery-2.png');"></div>
+            <div class="slide" style="background-image: url('assets/gallery-3.png');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-frame fade-in">
+                <h1 class="hero-title">AURA SEOUL</h1>
+                <p class="hero-intro" 
+                   data-ko="보이지 않는 가치를 담아내는 영혼의 미식 공간" 
+                   data-en="A soulful gourmet space capturing invisible values">
+                    보이지 않는 가치를 담아내는 영혼의 미식 공간
+                </p>
+                <a href="#about" class="hero-cta-btn" data-ko="우리의 이야기" data-en="Our Story">우리의 이야기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Centered) -->
+    <section id="about" class="section">
+        <div class="container fade-in">
+            <h2 class="section-title" data-ko="소개" data-en="About">소개</h2>
+            <div class="divider"></div>
+            <div class="about-text">
+                <p class="lead"
+                   data-ko="아우라는 보이지 않는 '순간의 가치'를 요리합니다. 자연이 허락한 제철 식재료의 본질을 탐구하고, 전통 한식의 발효 기법을 섬세한 프렌치 테크닉으로 풀어낸 '컨템포러리 서울 퀴진(Contemporary Seoul Cuisine)'을 접시 위에 펼쳐냅니다."
+                   data-en="Aura crafts the invisible 'value of the moment.' We explore the essence of seasonal ingredients granted by nature and present a 'Contemporary Seoul Cuisine' that translates traditional Korean fermentation through delicate French techniques.">
+                    아우라는 보이지 않는 '순간의 가치'를 요리합니다. 자연이 허락한 제철 식재료의 본질을 탐구하고, 전통 한식의 발효 기법을 섬세한 프렌치 테크닉으로 풀어낸 '컨템포러리 서울 퀴진(Contemporary Seoul Cuisine)'을 접시 위에 펼쳐냅니다.
+                </p>
+                <p
+                   data-ko="서울의 역동성 속에서 잠시 멈춰 선 평온한 섬과 같은 이 곳에서, 우리는 단순한 식사를 넘어 공간의 미학, 섬세한 소리, 그리고 깊은 향기가 어우러지는 잊지 못할 감각의 조화를 선사하고자 합니다."
+                   data-en="In this place, a serene island amidst the dynamism of Seoul, we offer more than just a meal. We present a harmony of senses—the aesthetics of space, delicate sounds, and deep aromas—that combine to create an unforgettable symphony of experience.">
+                    서울의 역동성 속에서 잠시 멈춰 선 평온한 섬과 같은 이 곳에서, 우리는 단순한 식사를 넘어 공간의 미학, 섬세한 소리, 그리고 깊은 향기가 어우러지는 잊지 못할 감각의 조화를 선사하고자 합니다.
+                </p>
+                <p
+                   data-ko="당신이 머무는 시간이 하나의 작품이 될 수 있도록, 아우라 서울은 매 순간 진정성을 다해 당신만의 특별한 미식 여정을 완성합니다."
+                   data-en="To ensure that every moment you stay becomes a work of art, Aura Seoul completes your unique culinary journey with profound sincerity at every turn.">
+                    당신이 머무는 시간이 하나의 작품이 될 수 있도록, 아우라 서울은 매 순간 진정성을 다해 당신만의 특별한 미식 여정을 완성합니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section (Centered) -->
+    <section id="team" class="section bg-alt">
+        <div class="container fade-in">
+            <h2 class="section-title" data-ko="팀" data-en="Team">팀</h2>
+            <div class="divider"></div>
+            <div class="centered-content">
+                <div class="team-card">
+                    <div class="team-info">
+                        <h3 data-ko="헤드 셰프, 김동휘" data-en="Head Chef, D.H. Kim">헤드 셰프, 김동휘</h3>
+                        <p data-ko="오랜 시간 다져온 탄탄한 기본기와 식재료에 대한 깊은 탐구를 바탕으로, 한국의 지역 토속 식재료를 창의적으로 해석합니다. '요리는 마음을 전달하는 언어'라는 철학 아래 모든 접시에 진심을 담아냅니다."
+                           data-en="Based on solid fundamentals honed over a long time and a deep exploration of ingredients, he creatively interprets local Korean ingredients. Under the philosophy that 'cooking is a language that conveys the heart,' he puts sincerity into every plate.">
+                            오랜 시간 다져온 탄탄한 기본기와 식재료에 대한 깊은 탐구를 바탕으로, 한국의 지역 토속 식재료를 창의적으로 해석합니다. '요리는 마음을 전달하는 언어'라는 철학 아래 모든 접시에 진심을 담아냅니다.
+                        </p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-info">
+                        <h3 data-ko="수석 소믈리에, 이정현" data-en="Head Sommelier, J.H. Lee">수석 소믈리에, 이정현</h3>
+                        <p data-ko="세계 각국의 희귀 와인부터 한국의 전통주까지, 요리의 복합적인 풍미를 완벽하게 끌어올리는 페어링의 연금술사입니다. 당신의 미각을 깨우는 최적의 셀렉션을 제안합니다."
+                           data-en="From rare world wines to traditional Korean liquors, she is an alchemist of pairing who perfectly elevates the complex flavors of dishes. She offers the optimal selection to awaken your palate.">
+                            세계 각국의 희귀 와인부터 한국의 전통주까지, 요리의 복합적인 풍미를 완벽하게 끌어올리는 페어링의 연금술사입니다. 당신의 미각을 깨우는 최적의 셀렉션을 제안합니다.
+                        </p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-info">
+                        <h3 data-ko="서비스 매니저, 박서연" data-en="Service Manager, S.Y. Park">서비스 매니저, 박서연</h3>
+                        <p data-ko="단순한 접객을 넘어, 고객 개개인의 취향과 무드를 세심하게 살피는 서비스의 장인입니다. 아우라 서울에서의 모든 순간이 막힘 없이 흐르도록 최상의 환대를 제공합니다."
+                           data-en="Beyond simple hospitality, she is a master of service who carefully looks into each guest's tastes and moods. She provides the highest level of hospitality so that every moment at Aura Seoul flows without interruption.">
+                            단순한 접객을 넘어, 고객 개개인의 취향과 무드를 세심하게 살피는 서비스의 장인입니다. 아우라 서울에서의 모든 순간이 막힘 없이 흐르도록 최상의 환대를 제공합니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Space Section (Centered) -->
+    <section id="space" class="section">
+        <div class="container fade-in">
+            <h2 class="section-title" data-ko="공간" data-en="Space">공간</h2>
+            <div class="divider"></div>
+            <div class="space-content" style="max-width: 1000px; margin: 0 auto;">
+                <div class="space-image" style="width: 100%; margin-bottom: 4rem; aspect-ratio: 3/2; background-color: #e0dcd3; border-radius: 2px;">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200" alt="Aura Space" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 2px;">
+                </div>
+                <div class="space-text">
+                    <p data-ko="아우라 서울의 공간은 '침묵과 여백'의 미학을 담고 있습니다. 무채색의 석재와 따스한 결을 지닌 원목 등 인위적이지 않은 소재들을 통해, 복잡한 일상에서 벗어나 내면의 평온에 집중할 수 있는 은신처를 구현했습니다."
+                       data-en="The space of Aura Seoul contains the aesthetics of 'silence and void.' Through non-artificial materials such as achromatic stone and warm-grained wood, we have created a sanctuary where you can escape from the complexities of daily life and focus on inner peace.">
+                        아우라 서울의 공간은 '침묵과 여백'의 미학을 담고 있습니다. 무채색의 석재와 따스한 결을 지닌 원목 등 인위적이지 않은 소재들을 통해, 복잡한 일상에서 벗어나 내면의 평온에 집중할 수 있는 은신처를 구현했습니다.
+                    </p>
+                    <p data-ko="시시각각 변하는 빛의 각도와 섬세하게 조율된 어둠의 대비는 테이블 위 요리에 오롯이 몰입하게 만들며, 공간 곳곳에 스며든 은은한 이끼와 나무의 향은 오감을 깨우는 또 다른 미학적 경험을 선사합니다."
+                       data-en="The ever-changing angles of light and the delicately tuned contrast of darkness allow you to fully immerse yourself in the dishes on the table. The subtle scent of moss and wood permeating every corner of the space offers another aesthetic experience that awakens all five senses.">
+                        시시각각 변하는 빛의 각도와 섬세하게 조율된 어둠의 대비는 테이블 위 요리에 오롯이 몰입하게 만들며, 공간 곳곳에 스며든 은은한 이끼와 나무의 향은 오감을 깨우는 또 다른 미학적 경험을 선사합니다.
+                    </p>
+                    <p data-ko="셰프의 다이내믹한 움직임을 마주할 수 있는 카운터 테이블부터, 온전한 우리만의 시간을 위한 프라이빗 다이닝 룸(PDR)까지. 우리는 이 곳이 단순한 식사 장소를 넘어, 생의 소중한 순간을 기록하는 캔버스가 되기를 바랍니다."
+                       data-en="From the counter table where you can face the chef's dynamic movements to the Private Dining Room (PDR) for your exclusive moments. We hope this place becomes more than just a dining area; a canvas to record precious moments of life.">
+                        셰프의 다이내믹한 움직임을 마주할 수 있는 카운터 테이블부터, 온전한 우리만의 시간을 위한 프라이빗 다이닝 룸(PDR)까지. 우리는 이 곳이 단순한 식사 장소를 넘어, 생의 소중한 순간을 기록하는 캔버스가 되기를 바랍니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Gallery Slider -->
+    <section id="menu-gallery" class="section bg-alt">
+        <div class="container" style="max-width: 100%;">
+            <h2 class="section-title" data-ko="갤러리" data-en="Gallery">갤러리</h2>
+            <div class="divider"></div>
+            <div class="menu-slider-container">
+                <div class="menu-slider-track">
+                    <div class="menu-slide-item"><img loading="lazy" src="assets/gallery-1.png" class="menu-slide-img" alt="Dish 1"><p class="menu-slide-title">Seasonal Inspiration</p></div>
+                    <div class="menu-slide-item"><img loading="lazy" src="assets/gallery-2.png" class="menu-slide-img" alt="Dish 2"><p class="menu-slide-title">Artisan Plating</p></div>
+                    <div class="menu-slide-item"><img loading="lazy" src="assets/gallery-4.png" class="menu-slide-img" alt="Dish 3"><p class="menu-slide-title">Signature Essence</p></div>
+                    <div class="menu-slide-item"><img loading="lazy" src="assets/hero-image.png" class="menu-slide-img" alt="Dish 4"><p class="menu-slide-title">Modern Classic</p></div>
+                    <div class="menu-slide-item"><img loading="lazy" src="assets/gallery-1.png" class="menu-slide-img" alt="Dish 5"><p class="menu-slide-title">Pure Harmony</p></div>
+                    <div class="menu-slide-item"><img loading="lazy" src="assets/gallery-2.png" class="menu-slide-img" alt="Dish 6"><p class="menu-slide-title">Culinary Aura</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Menu Section (Centered) -->
+    <section id="menu" class="section">
+        <div class="container fade-in">
+            <h2 class="section-title" data-ko="메뉴" data-en="Menu">메뉴</h2>
+            <div class="divider"></div>
+            <p class="menu-notice" 
+               data-ko="* 모든 코스 메뉴는 계절 식재료 수급에 따라 변경될 수 있습니다." 
+               data-en="* Menus are subject to change according to seasonal ingredient availability.">
+                * 모든 코스 메뉴는 계절 식재료 수급에 따라 변경될 수 있습니다.
+            </p>
+
+            <div class="menu-columns">
+                <div class="menu-column">
+                    <h3 class="menu-cat-title">Lunch Course</h3>
+                    <span class="course-price-tag">120,000</span>
+                    <div class="dish-list">
+                        <span class="dish-item-name" data-ko="아뮤즈 부쉬" data-en="Amuse-Bouche">아뮤즈 부쉬</span>
+                        <span class="dish-item-name" data-ko="계절 채소와 부라타" data-en="Seasonal Greens & Burrata">계절 채소와 부라타</span>
+                        <span class="dish-item-name" data-ko="트러플 생면 파스타" data-en="Truffle Fresh Pasta">트러플 생면 파스타</span>
+                        <span class="dish-item-name" data-ko="오늘의 생선 또는 한우 채끝" data-en="Catch of the Day or Hanwoo Beef">오늘의 생선 또는 한우 채끝</span>
+                        <span class="dish-item-name" data-ko="시그니처 디저트" data-en="Signature Dessert">시그니처 디저트</span>
+                        <span class="dish-item-name" data-ko="커피 또는 차" data-en="Coffee or Tea">커피 또는 차</span>
+                    </div>
+                </div>
+                <div class="menu-column">
+                    <h3 class="menu-cat-title">Dinner Course</h3>
+                    <span class="course-price-tag">250,000</span>
+                    <div class="dish-list">
+                        <span class="dish-item-name" data-ko="셀렉션 오브 아뮤즈" data-en="Selection of Amuse">셀렉션 오브 아뮤즈</span>
+                        <span class="dish-item-name" data-ko="트러플 스켈럽 크루도" data-en="Truffle Scallop Crudo">트러플 스켈럽 크루도</span>
+                        <span class="dish-item-name" data-ko="전복과 화이트 아스파라거스" data-en="Abalone & White Asparagus">전복과 화이트 아스파라거스</span>
+                        <span class="dish-item-name" data-ko="비스크 랍스터" data-en="Bisque Lobster">비스크 랍스터</span>
+                        <span class="dish-item-name" data-ko="숯불 투뿔 한우" data-en="Charcoal-Grilled Hanwoo">숯불 투뿔 한우</span>
+                        <span class="dish-item-name" data-ko="클렌저" data-en="Cleanser">클렌저</span>
+                        <span class="dish-item-name" data-ko="아우라 시그니처" data-en="Aura Signature">아우라 시그니처</span>
+                        <span class="dish-item-name" data-ko="미냐르디즈와 차" data-en="Mignardises & Tea">미냐르디즈와 차</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-extras fade-in">
+                <div class="wine-list-section">
+                    <p class="extra-title">* Wine List</p>
+                    <a href="winelist.html" target="_blank" class="download-btn">Download / View List</a>
+                </div>
+                <div class="corkage-section">
+                    <p class="extra-title">Corkage</p>
+                    <p class="extra-desc" data-ko="테이블 당 최대 와인 1병 반입 가능(750ml 기준)" data-en="Max 1 bottle per table (750ml)">테이블 당 최대 와인 1병 반입 가능(750ml 기준)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation & Experience (CatchTable Integration) -->
+    <section id="booking-experience" class="section bg-alt" style="padding: 10rem 5rem;">
+        <div class="container fade-in">
+            <div class="booking-grid">
+                <div class="booking-text">
+                    <h2 class="section-title" style="text-align:left; margin-bottom: 2rem;" data-ko="캐치테이블 예약" data-en="CatchTable Booking">캐치테이블 예약</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 3rem;" data-ko="아우라 서울은 고객님들께 보다 편리하고 안정적인 예약 환경을 제공하기 위해 '캐치테이블' 공식 앱을 통한 예약을 진행하고 있습니다. 실시간으로 변동되는 잔여석 확인과 동시에 간편하게 예약을 확정하실 수 있습니다."
+                       data-en="Aura Seoul handles reservations through the official 'CatchTable' app to provide a more convenient and stable booking environment for our customers. You can check real-time availability and confirm your booking instantly.">
+                        아우라 서울은 고객님들께 보다 편리하고 안정적인 예약 환경을 제공하기 위해 '캐치테이블' 공식 앱을 통한 예약을 진행하고 있습니다. 실시간으로 변동되는 잔여석 확인과 동시에 간편하게 예약을 확정하실 수 있습니다.
+                    </p>
+                    <a href="https://app.catchtable.co.kr/" target="_blank" class="hero-cta-btn" style="background:#000; color:#fff;" data-ko="지금 예약하기" data-en="Book Now">지금 예약하기</a>
+                </div>
+                <div class="booking-mockup">
+                    <!-- Phone Frame Mockup -->
+                    <div class="phone-frame">
+                        <img loading="lazy" src="assets/catchtable.png" alt="CatchTable App">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Community (Board) Section -->
+    <section id="board" class="section" style="min-height: 100vh;">
+        <div class="container fade-in">
+            <h2 class="section-title" data-ko="커뮤니티" data-en="Community">커뮤니티</h2>
+            <div class="divider"></div>
+            
+            <div class="board-container">
+                <table class="board-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 10%;">No.</th>
+                            <th style="width: 15%;">구분</th>
+                            <th style="width: 45%;">제목 (Subject)</th>
+                            <th style="width: 15%;">작성자 (Author)</th>
+                            <th style="width: 15%;">날짜 (Date)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="board-body">
+                        <!-- Pinned Notice 1 -->
+                        <tr class="pinned-row">
+                            <td>[공지]</td>
+                            <td><span class="tag notice">행사</span></td>
+                            <td class="board-subject" data-content="Aura Seoul Grand Opening 행사 안내입니다. 많은 관심 부탁드립니다.">Aura Seoul Grand Opening 행사 안내</td>
+                            <td>Manager</td>
+                            <td>2026.05.01</td>
+                        </tr>
+                        <!-- Pinned Notice 2 -->
+                        <tr class="pinned-row">
+                            <td>[공지]</td>
+                            <td><span class="tag notice">코스</span></td>
+                            <td class="board-subject" data-content="모든 코스 메뉴는 계절 식재료 수급에 따라 메뉴 구성이 변경될 수 있음을 안내드립니다.">계절별 코스 변경 안내 가이드</td>
+                            <td>Manager</td>
+                            <td>2026.05.01</td>
+                        </tr>
+                        <!-- Mock Review -->
+                        <tr>
+                            <td>3</td>
+                            <td><span class="tag review">리뷰</span></td>
+                            <td class="board-subject" data-content="정말 최고의 경험이었습니다. 특히 메인 코스가 훌륭했어요.">평생 잊지 못할 저녁 식사였습니다.</td>
+                            <td>이*혁</td>
+                            <td>2026.05.20</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><span class="tag review">리뷰</span></td>
+                            <td class="board-subject" data-content="차분한 분위기에서 즐기는 파인 다이닝이 인상적이었습니다.">조용한 분위기에서 멋진 식사였습니다.</td>
+                            <td>박*은</td>
+                            <td>2026.05.18</td>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td><span class="tag inquiry">문의</span></td>
+                            <td class="board-subject" data-content="6인이 방문하려고 하는데 룸 예약이 가능한가요?">단체석 예약 문의 드립니다.</td>
+                            <td>최*우</td>
+                            <td>2026.05.15</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="board-actions">
+                    <button class="board-write-btn" data-ko="글쓰기 / 리뷰 남기기" data-en="Write Post / Review">글쓰기 / 리뷰 남기기</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Map & Visit Section -->
+    <section id="location" class="section bg-alt">
+        <div class="container fade-in">
+            <h2 class="section-title" data-ko="오시는 길" data-en="Location">오시는 길</h2>
+            <div class="divider"></div>
+            
+            <div class="map-container">
+                <div class="map-box" style="position:relative; width:100%; height:450px; overflow:hidden; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.739773262615!2d127.04753731558778!3d37.52596497980556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca49880f059e7%3A0xb3df69e988220f83!2sCheongdam-dong%2C%20Gangnam-gu%2C%20Seoul!5e0!3m2!1sen!2skr!4v1620000000000!5m2!1sen!2skr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="location-details" style="margin-top:3rem; text-align:center;">
+                    <p class="address" style="font-size:1.2rem; color:var(--color-text-main); font-family: var(--font-serif);" data-ko="서울특별시 강남구 청담동 아우라 빌딩 2F" data-en="2F Aura Building, Cheongdam, Seoul">서울특별시 강남구 청담동 아우라 빌딩 2F</p>
+                    <p class="sub-detail" style="font-size:0.9rem; color:#888; margin-top:1rem; letter-spacing: 0.05rem;" data-ko="지하철: 7호선 청담역 9번 출구에서 도보 5분" data-en="Subway: 5 min walk from Exit 9, Cheongdam St. (Line 7)">지하철: 7호선 청담역 9번 출구에서 도보 5분</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container fade-in">
+            <h2 data-ko="예약 및 문의" data-en="Reservation & Inquiry">예약 및 문의</h2>
+            <div class="footer-info">
+                <div class="contact-links" style="display: flex; flex-direction: column; align-items: center; gap: 1rem; margin-bottom: 3rem;">
+                    <a href="https://blog.naver.com/auraseoul" target="_blank" class="footer-link">NAVER BLOG</a>
+                    <a href="https://instagram.com/dong_gu02" target="_blank" class="footer-link">INSTAGRAM @dong_gu02</a>
+                    <a href="https://booking.naver.com/" target="_blank" class="footer-link">NAVER RESERVATION</a>
+                </div>
+                <p>reserve@aurant.com</p>
+                <p>02-1234-5678</p>
+                <p data-ko="서울특별시 강남구 청담동 아우라 빌딩 2F" data-en="2F Aura Building, Cheongdam, Seoul">서울특별시 강남구 청담동 아우라 빌딩 2F</p>
+                <p style="margin-top: 3rem; opacity: 0.5;">&copy; 2026 aura seoul. all rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="modal-overlay" class="modal-overlay"></div>
+    
+    <!-- Write Post Modal -->
+    <div id="write-modal" class="modal">
+        <div class="modal-header">
+            <h3 data-ko="새 글 작성" data-en="New Post">새 글 작성</h3>
+            <button class="modal-close">&times;</button>
+        </div>
+        <form id="board-write-form">
+            <input type="text" id="post-subject" placeholder="제목" data-ko-placeholder="제목" data-en-placeholder="Subject" required>
+            <input type="text" id="post-author" placeholder="작성자" data-ko-placeholder="작성자" data-en-placeholder="Author" required>
+            <textarea id="post-content" placeholder="내용을 입력하세요..." data-ko-placeholder="내용을 입력하세요..." data-en-placeholder="Enter content here..." rows="10" required></textarea>
+            <button type="submit" class="submit-btn" data-ko="등록하기" data-en="Post">등록하기</button>
+        </form>
+    </div>
+
+    <!-- View Post Modal -->
+    <div id="view-modal" class="modal">
+        <div class="modal-header">
+            <h3 id="view-subject">제목</h3>
+            <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="post-info">
+                <span id="view-author">작성자</span> | <span id="view-date">날짜</span>
+                <button id="delete-post-btn" class="delete-link" style="display:none; margin-left: 1rem; color: #ff4d4d; border:none; background:none; cursor:pointer; font-size: 0.7rem;" data-ko="[삭제]" data-en="[Delete]">[삭제]</button>
+            </div>
+            <div id="view-content" class="post-content-area">
+                내용이 여기에 표시됩니다.
+            </div>
+            <div class="reply-section">
+                <h4 data-ko="답글" data-en="Replies">답글</h4>
+                <div id="replies-container">
+                    <!-- Replies will appear here -->
+                </div>
+                <form id="reply-form">
+                    <textarea placeholder="따뜻한 답글을 남겨주세요..." data-ko-placeholder="따뜻한 답글을 남겨주세요..." data-en-placeholder="Leave a warm reply..." required></textarea>
+                    <button type="submit" class="reply-btn" data-ko="답글 남기기" data-en="Post Reply">답글 남기기</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Burgundy Cursor Dot -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+
+    <!-- Firebase Compat SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

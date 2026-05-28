@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine List | aura seoul</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;1,400&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+            --color-bg: #d1ccc2;
+            --color-text: #111;
+        }
+        body {
+            margin: 0;
+            padding: 4rem 2rem;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            font-family: var(--font-sans);
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.4);
+            padding: 5rem 4rem;
+            box-sizing: border-box;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            letter-spacing: 0.3rem;
+            margin-bottom: 1rem;
+            text-transform: lowercase;
+        }
+        h1 {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 0.1rem;
+            text-transform: uppercase;
+            margin: 0;
+            border-bottom: 1px solid #999;
+            display: inline-block;
+            padding-bottom: 1rem;
+        }
+        .category {
+            margin-bottom: 4rem;
+        }
+        .category-title {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 2rem;
+            letter-spacing: 0.05rem;
+        }
+        .wine-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            line-height: 1.4;
+            align-items: baseline;
+        }
+        .wine-name {
+            flex: 1;
+            padding-right: 1rem;
+        }
+        .wine-vintage {
+            width: 50px;
+            text-align: right;
+            color: #555;
+        }
+        .wine-price {
+            width: 80px;
+            text-align: right;
+            font-weight: 400;
+        }
+        .print-btn {
+            display: block;
+            width: 200px;
+            margin: 4rem auto 0;
+            padding: 1rem;
+            text-align: center;
+            background: #111;
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.8rem;
+            letter-spacing: 0.1rem;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: none;
+            transition: 0.3s;
+        }
+        .print-btn:hover {
+            background: #444;
+        }
+        @media print {
+            body { background-color: white; padding: 0; }
+            .container { box-shadow: none; border: none; padding: 2rem; }
+            .print-btn { display: none; }
+        }
+        @media (max-width: 600px) {
+            .container { padding: 3rem 1.5rem; }
+            .wine-item { flex-direction: column; margin-bottom: 1.5rem; border-bottom: 1px dashed rgba(0,0,0,0.1); padding-bottom: 0.5rem; }
+            .wine-vintage, .wine-price { text-align: left; width: auto; margin-top: 0.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">aura seoul</div>
+            <h1>Wine List</h1>
+        </div>
+
+        <div class="category">
+            <div class="category-title">Champagne</div>
+            <div class="wine-item">
+                <div class="wine-name">Dom Pérignon, Brut</div>
+                <div class="wine-vintage">2013</div>
+                <div class="wine-price">450,000</div>
+            </div>
+            <div class="wine-item">
+                <div class="wine-name">Krug, Grande Cuvée 170ème Édition</div>
+                <div class="wine-vintage">NV</div>
+                <div class="wine-price">620,000</div>
+            </div>
+            <div class="wine-item">
+                <div class="wine-name">Louis Roederer, Cristal</div>
+                <div class="wine-vintage">2014</div>
+                <div class="wine-price">850,000</div>
+            </div>
+            <div class="wine-item">
+                <div class="wine-name">Billecart-Salmon, Brut Réserve</div>
+                <div class="wine-vintage">NV</div>
+                <div class="wine-price">180,000</div>
+            </div>
+        </div>
+
+        <div class="category">
+            <div class="category-title">White Wine</div>
+            <div class="wine-item">
+                <div class="wine-name">Domaine Leflaive, Puligny-Montrachet</div>
+                <div class="wine-vintage">2020</div>
+                <div class="wine-price">550,000</div>
+            </div>
+            <div class="wine-item">
+                <div class="wine-name">Egon Müller, Scharzhofberger Riesling Kabinett</div>
+                <div class="wine-vintage">2021</div>
+                <div class="wine-price">380,000</div>
+            </div>
+            <div class="wine-item">
+                <div class="wine-name">Cloudy Bay, Sauvignon Blanc</div>
+                <div class="wine-vintage">2022</div>
+                <div class="wine-price">120,000</div>
+            </div>
+        </div>
+
+        <div class="category">
+            <div class="category-title">Red Wine</div>
+            <div class="wine-item">
+                <div class="wine-name">Château Margaux, 1er Grand Cru Classé</div>
+                <div class="wine-vintage">2015</div>
+                <div class="wine-price">1,800,000</div>
+            </div>
+            <div class="wine-item">
+                <div class="wine-name">Opus One, Napa Valley</div>
+                <div class="wine-vintage">2018</div>
+                <div class="wine-price">1,200,000</div>
+            </div>
+            <div class="wine-item">
+                <div class="wine-name">Tenuta San Guido, Sassicaia</div>
+                <div class="wine-vintage">2019</div>
+                <div class="wine-price">680,000</div>
+            </div>
+            <div class="wine-item">
+                <div class="wine-name">Domaine de la Romanée-Conti, Échézeaux</div>
+                <div class="wine-vintage">2017</div>
+                <div class="wine-price">3,500,000</div>
+            </div>
+        </div>
+        
+        <button class="print-btn" onclick="window.print()">PDF로 저장하기 / 인쇄</button>
+    </div>
+</body>
+</html>
